@@ -52,7 +52,7 @@ The included `appsettings.json` file under the `CovidSafe.API` project provides 
 # Running the CovidSafe Backend
 
 1. Deploy the services listed above to the target Azure subscription.
-  * While Visual Studio can help users create an App Service directly, services like Azure CosmosDB must already be created to host a local development environment.
+While Visual Studio can help users create an App Service directly, services like Azure CosmosDB must already be created to host a local development environment.
 2. Clone this repository and open CovidSafe.sln in Visual Studio.
 3. Under `CovidSafe.API`, open `appsettings.json`.
 4. Using the above section on Environment variables, fill in or replace any values with those for the target hosting environment.
