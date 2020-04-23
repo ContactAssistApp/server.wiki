@@ -2,7 +2,9 @@
 
 The CovidSafe Backend has been tested for deployment in a Microsoft Azure environment. Being an ASP.NET Core Web API, it should be deployable in any IIS environment as long as the environment variables are set properly.
 
-These instructions assume you are running Visual Studio 2019 or later and are generally familiar with creating resources using the Azure Portal. The [Azure documentation site](https://docs.microsoft.com/en-us/azure/) may be helpful for getting started. Given the potential scale of any contact tracing operation it is *imperative* any host operating one of these services has a decent understanding of how to manage the underlying infrastructure.
+These instructions assume you are running Visual Studio 2019 or later and are generally familiar with creating resources using the Azure Portal. The [Azure documentation site](https://docs.microsoft.com/en-us/azure/) may be helpful for getting started.
+
+Given the potential scale of any contact tracing operation it is *imperative* any host operating one of these services has a decent understanding of how to manage the underlying infrastructure.
 
 ## Stack
 
