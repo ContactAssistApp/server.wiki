@@ -1,1 +1,1 @@
-Welcome to the CovidSafe Backend wiki!
+Welcome to the CovidSafe Backend wiki! Use the Table of Contents to learn more about deploying and extending this project.
