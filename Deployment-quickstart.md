@@ -8,7 +8,7 @@ Given the potential scale of any contact tracing operation it is *imperative* an
 
 ## Stack
 
-At a **minimum**, the following resources are required to host:
+At **minimum**, the following resources are required to host:
 
 * [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/)
   * `.NET Core 2.1 (LTS)` Runtime stack
