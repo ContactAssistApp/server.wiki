@@ -62,4 +62,6 @@ Upon successful compilation, the system default web browser will launch and navi
 
 # Deployment to Azure
 
-Assuming the necessary resources have been deployed to the target Azure Subscription, deployment is as simple as right-clicking `CovidSafe.API` in Visual Studio and clicking 'Publish...'
+Assuming the necessary resources have been deployed to the target Azure Subscription, deployment is as simple as right-clicking `CovidSafe.API` in Visual Studio and clicking 'Publish...'.
+
+Select the correct Subscription, Resource Group, and App Service slot to deploy.
