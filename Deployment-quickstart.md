@@ -56,7 +56,7 @@ While Visual Studio can help users create an App Service directly, services like
 2. Clone this repository and open CovidSafe.sln in Visual Studio.
 3. Under `CovidSafe.API`, open `appsettings.json`.
 4. Using the above section on Environment variables, fill in or replace any values with those for the target hosting environment.
-5. Click 'IIS Express' or press F5 to start the debugger.
+5. In the Visual Studio UI, click 'IIS Express' **or** press F5 to start the debugger.
 
 Upon successful compilation, the system default web browser will launch and navigate to `https://localhost:44347/swagger`. If the Swagger documentation appears, it is a good sign the service is operating correctly.
 
