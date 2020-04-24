@@ -1,15 +1,16 @@
 # Contents
 
-[Home](https://github.com/covidsafe/Backend/wiki)
+1. [Home](https://github.com/covidsafe/Backend/wiki)
 
 ## Deployment
 
-[Quickstart](https://github.com/covidsafe/Backend/wiki/Deployment-quickstart)
+1. [Quickstart](https://github.com/covidsafe/Backend/wiki/Deployment-quickstart)
 
 ## Usage
 
-[Content formatting](https://github.com/covidsafe/Backend/wiki/Content-Formatting)
+1. [API Usage](https://github.com/covidsafe/Backend/wiki/API-Usage)
+2. [Content Formatting](https://github.com/covidsafe/Backend/wiki/Content-Formatting)
 
 ## Advanced Topics
 
-[Changing DBMS](https://github.com/covidsafe/Backend/wiki/Changing-DBMS)
+1. [Changing DBMS](https://github.com/covidsafe/Backend/wiki/Changing-DBMS)
