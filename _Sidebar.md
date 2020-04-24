@@ -14,3 +14,4 @@
 ## Advanced Topics
 
 1. [Changing DBMS](https://github.com/covidsafe/Backend/wiki/Changing-DBMS)
+2. [Load Balancing](https://github.com/covidsafe/Backend/wiki/Load-Balancing)
