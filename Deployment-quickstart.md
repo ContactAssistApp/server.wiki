@@ -14,6 +14,7 @@ At **minimum**, the following resources are required to host:
   * `.NET Core 2.1 (LTS)` Runtime stack
 * [Azure CosmosDB](https://docs.microsoft.com/en-us/azure/cosmos-db/)
   * `Core (SQL)` API
+  * Use `/partitionKey` as the Partition Key when creating a container.
 
 ## Environment variables
 
@@ -48,6 +49,7 @@ The included `appsettings.json` file under the `CovidSafe.API` project provides 
     * Via an Azure Key Vault.
     * Via the Connection Strings section of the Azure Portal.
     * Via `appsettings.json` (for local environments).
+  * Example: `AccountEndpoint={hostUrl};AccountKey={cosmosKey}`
 
 # Running the CovidSafe Backend
 
