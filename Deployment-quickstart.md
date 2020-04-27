@@ -34,7 +34,7 @@ At **minimum**, the following resources are required to host:
   * Ex: `2020-04-15`
 * `KeyVaultUrl` (optional)
   * URL to the Azure Key Vault used by the web service, if desired.
-  * This is **strongly** recommended for production environments. The current implementation uses Managed Service Identity (MSI) to avoid managing connection strings. See [this article](https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity?tabs=dotnet) for information on enabling an Identity for your App Service. 
+  * This is **strongly** recommended for production environments. The current implementation uses Managed Service Identity (MSI) to avoid managing connection strings. See [this article](https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity?tabs=dotnet) for information on enabling an Identity for your App Service. Ensure your Microsoft Account also has an Access Policy to enable `Get` and `List` permissions so you can use it when debugging locally.
   * Ex: `https://myvaultname.vault.azure.net/`
 * `SwaggerHosts`
   * Semi-colon (;) delimited string of hosts
@@ -47,7 +47,6 @@ The included `appsettings.json` file under the `CovidSafe.API` project provides 
 * `CosmosConnection`
   * Connection string used to access the Azure CosmosDB instance. This can be specified in a few ways:
     * Via an Azure Key Vault.
-      * This is the safest option. Ensure your Key Vault has an access policy which allows your Microsoft Account to `Get` and `List` keys to enable local debug.
     * Via the Connection Strings section of the Azure Portal.
     * Via `appsettings.json` (for local environments).
       * If you use this option, be mindful: do **NOT** check the file into source control or you will have shared application secrets in a repository!
