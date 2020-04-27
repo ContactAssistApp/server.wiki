@@ -47,6 +47,7 @@ The included `appsettings.json` file under the `CovidSafe.API` project provides 
 * `CosmosConnection`
   * Connection string used to access the Azure CosmosDB instance. This can be specified in a few ways:
     * Via an Azure Key Vault.
+      * This is the safest option. Ensure your Key Vault has an access policy which allows your Microsoft Account to `Get` and `List` keys to enable local debug.
     * Via the Connection Strings section of the Azure Portal.
     * Via `appsettings.json` (for local environments).
       * If you use this option, be mindful: do **NOT** check the file into source control or you will have shared application secrets in a repository!
