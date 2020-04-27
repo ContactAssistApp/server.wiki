@@ -49,6 +49,7 @@ The included `appsettings.json` file under the `CovidSafe.API` project provides 
     * Via an Azure Key Vault.
     * Via the Connection Strings section of the Azure Portal.
     * Via `appsettings.json` (for local environments).
+      * If you use this option, be mindful: do **NOT** check the file into source control or you will have shared application secrets in a repository!
   * Ex: `AccountEndpoint={hostUrl};AccountKey={cosmosKey}`
 
 # Running the CovidSafe Backend
